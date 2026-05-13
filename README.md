@@ -2,6 +2,17 @@
 
 An Anchor program that lets users create per-user vaults, deposit SOL, withdraw SOL, and close their vault. Each user has a PDA-backed vault account and a `UserVault` state account that stores bump seeds.
 
+### How to run and test
+
+#### Running Ts tests
+```
+surfpool start
+anchor test --skip-local-validator
+```
+
+#### Running Rust tests
+`cargo test`
+
 ### Program methods
 
 | Method | Description |
